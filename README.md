@@ -109,3 +109,26 @@ This is an academic project demonstrating visual cryptography concepts. It is no
 
 B.Tech – Electronics & Communication Engineering  
 Indian Institute of Technology Roorkee
+
+
+## Two-Share Demonstration
+
+**Original QR Code**
+
+![Original demo QR](assets/demo_visual_cryptography_qr.png)
+
+**Generated Share 1**
+
+![Share 1](assets/two_shares_1.png)
+
+**Generated Share 2**
+
+![Share 2](assets/two_shares_2.png)
+
+**Overlaid Shares**
+
+![Overlaid shares](assets/two_stacked.png)
+
+**Recovered QR Code**
+
+![Recovered QR](assets/two_recovered.png)
