@@ -94,22 +94,6 @@ Output files are stored in automatically generated folders.
 
 To understand the principles of visual cryptography, implement image-based secret sharing, and explore QR code protection through randomized share generation and reconstruction.
 
-## 📚 References
-
-- Naor, M. and Shamir, A. (1994). *Visual Cryptography*.
-- Cao, X., Feng, L., Cao, P. and Hu, J. (2016). *Secure QR Code Scheme Based on Visual Cryptography*.
-
-## ⚠️ Disclaimer
-
-This is an academic project demonstrating visual cryptography concepts. It is not a production-ready QR payment security system.
-
-## 👨‍💻 Author
-
-**Soham Hirpara**
-
-B.Tech – Electronics & Communication Engineering  
-Indian Institute of Technology Roorkee
-
 
 ## Two-Share Demonstration
 
@@ -132,3 +116,19 @@ Indian Institute of Technology Roorkee
 **Recovered QR Code**
 
 ![Recovered QR](assets/two_recovered.png)
+
+## 📚 References
+
+- Naor, M. and Shamir, A. (1994). *Visual Cryptography*.
+- Cao, X., Feng, L., Cao, P. and Hu, J. (2016). *Secure QR Code Scheme Based on Visual Cryptography*.
+
+## ⚠️ Disclaimer
+
+This is an academic project demonstrating visual cryptography concepts. It is not a production-ready QR payment security system.
+
+## 👨‍💻 Author
+
+**Soham Hirpara**
+
+B.Tech – Electronics & Communication Engineering  
+Indian Institute of Technology Roorkee
