@@ -31,7 +31,7 @@ This project implements two approaches:
 - Image processing using Pillow.
 - PNG output for generated shares.
 - Stacked image and reconstructed QR output.
-- Validation for mismatched, damaged, or invalid shares.
+- Basic validation of share formats, dimensions, and pixel patterns.
 - Automatic output folder creation.
 
 ## 🛠️ Technologies Used
